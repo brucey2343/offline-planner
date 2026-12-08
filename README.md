@@ -12,7 +12,13 @@ A self-contained, offline-first task and printable planning app that runs locall
 
 ## Features
 
-Daily, Weekly, Monthly and Anytime views (old Backlog tasks preserved in Anytime or dated views); dated and undated tasks; nested subtasks up to four levels; custom repeat intervals in days, weeks and months with day-of-month selection; overdue and upcoming tasks; independent priority and energy requirements; bulk task actions; repeated task entry without losing focus; independently stacked on-screen sections; collapsible priority groups; four-corner resize handles; per-view Print toggles that do not hide Plan tasks; dynamic custom-section destinations; custom printable A4 layouts with view and sheet selection; offline browser storage; Base64 backup transfers with merge review and recovery safeguards.
+Daily, Weekly, Monthly and Anytime views; dated and undated tasks; nested subtasks; custom recurrence; independent priority, urgency and category filters; selectable grouping; bulk task actions; explicit overdue rescheduling with journal history; expandable task properties; general task notes and timestamped journals; optional Eisenhower Matrix with manual overrides; separate screen and print settings for completed subtasks; custom A4 layouts with adaptive empty scratchpad space; local browser storage; Base64 backup transfers with merge review and recovery safeguards.
+
+## December 2026 test preview
+
+This update removes active effort controls while retaining historical fields for compatibility. Printouts use compact task text, dates and priority tints. Import receipts can be dismissed until the next import. The app remains fully offline.
+
+Automated regression checks passed on the development source; practical device and physical A4 print testing remain outstanding. Back up before testing. The new app accepts older transfers, but older builds may reject exports containing new journal records. Keep a pre-upgrade backup for rollback.
 
 ## Privacy and release policy
 
